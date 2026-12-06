@@ -1,0 +1,12 @@
+{
+  "name": "simple-node-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js HTTP echo server",
+  "main": "echo.js",
+  "scripts": {
+    "start": "node echo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
