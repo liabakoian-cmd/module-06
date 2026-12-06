@@ -92,4 +92,4 @@ docker compose -f task-2/docker-compose.yaml --env-file task-2/.env down -v
 
 Примечание
 
-PostgreSQL и Redis развёрнуты и подключены к backend-сети. Исходное Echo
+PostgreSQL и Redis развёрнуты и подключены к backend-сети. Исходное Echo Node.js приложение пока не выполняет запросы к этим сервисам.

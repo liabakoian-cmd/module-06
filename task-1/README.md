@@ -13,6 +13,7 @@ Environment variables: the application port is configurable through PORT.
 Small runtime: no unnecessary npm dependencies are installed.
 Explicit working directory: application files are stored in /app.
 Exec-form CMD: the application starts using Docker's recommended exec form.
+File ownership: application files are copied with ownership assigned to node.
 Build the image
 
 Run from the repository root:
@@ -55,12 +56,25 @@ docker rm echo-node-server
 
 Docker Hub
 
-## Docker Hub
-
 Published image:
 
 https://hub.docker.com/r/li177b/echo-node-server
 
+Image tag: 1.0
+
 Pull image:
 
+powershell
 docker pull li177b/echo-node-server:1.0
+
+
+Run the published image:
+
+powershell
+docker run -d --name echo-node-server -p 8083:8083 li177b/echo-node-server:1.0
+
+Image size
+
+The image is published on Docker Hub. Its size can be checked in the repository's Tags section.
+
+Docker Hub: https://hub.docker.com/r/li177b/echo-node-server

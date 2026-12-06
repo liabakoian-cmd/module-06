@@ -3,7 +3,7 @@ resolver 127.0.0.11 valid=10s ipv6=off;
 
 upstream node_app {
     zone node_app 64k;
-    server app:8083 resolve;
+    server app:${APP_INTERNAL_PORT} resolve;
 }
 
 server {
@@ -20,3 +20,4 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 }
+
