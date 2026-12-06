@@ -12,3 +12,6 @@ npm-debug.log*
 
 secrets/*
 !secrets/*.example
+# Task 2 secrets
+/task-2/secrets/*
+!/task-2/secrets/*.example
